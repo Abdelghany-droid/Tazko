@@ -1,0 +1,14 @@
+{
+  "name": "app-name-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Task management monorepo — replace [APP_NAME] via env",
+  "scripts": {
+    "server:dev": "npm run dev --prefix server",
+    "server:build": "npm run build --prefix server",
+    "server:test": "npm test --prefix server",
+    "client:start": "npm start --prefix client",
+    "client:test": "npm test --prefix client",
+    "test": "npm run server:test && npm run client:test"
+  }
+}
